@@ -161,8 +161,12 @@ class Handler(BaseHTTPRequestHandler):
                 self._send(200, report.asset("web.js").encode("utf-8"), "text/javascript; charset=utf-8")
             elif u.path == "/engine.js":
                 self._send(200, report.asset("engine.js").encode("utf-8"), "text/javascript; charset=utf-8")
-            elif u.path.startswith("/fonts/") and u.path[7:] in report.FONTS:
-                self._send(200, report.font(u.path[7:]), "font/woff2", {"Cache-Control": "max-age=86400"})
+            elif u.path == "/tests.json":
+                p = self.root / "docs" / "tests.json"  # written by docs/build.py, optional
+                if p.is_file():
+                    self._send(200, p.read_bytes(), "application/json; charset=utf-8")
+                else:
+                    self._send(404, b"no test report yet: run python docs/build.py", "text/plain")
             elif u.path == "/api/status":
                 self._json(200, {"version": __version__, "files": data_files(self.root), "preload": self.preload})
             elif u.path == "/api/job":

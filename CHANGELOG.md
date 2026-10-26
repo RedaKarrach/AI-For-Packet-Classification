@@ -16,5 +16,6 @@ First release: LAB 03 (unsupervised exploration of UNSW-NB15) turned into a tool
 - `predict`: apply a saved model to another capture and grade it there.
 - Terminal report, local web UI with a robustness playground, single-file HTML report, GitHub Pages demo,
   the lab's figures as PNG files, and an offline demo on synthetic flows.
-- The page explains every result in plain words first (French by default, English on the switch, light
-  and dark themes); the technical metrics are folded under "technical details".
+- A simple page: the results, two charts, the groups, a live demo of the model in the browser, and the
+  test results as proof (French by default, English on the switch, light and dark themes).
+- `docs/build.py` runs the tests, then rebuilds the GitHub Pages demo; it stops if a test fails.

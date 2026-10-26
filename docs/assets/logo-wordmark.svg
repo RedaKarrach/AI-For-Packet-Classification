@@ -18,7 +18,7 @@
     <path d="M166 50 l30 30 m0 -30 l-30 30" stroke="#d9b45a" stroke-width="11" stroke-linecap="round"/>
   </g>
 
-  <text x="236" y="132" font-family="'Instrument Serif', 'Iowan Old Style', 'Palatino Linotype', Georgia, serif" font-style="italic" font-size="108" fill="#f3ecea">flow<tspan fill="#d98a90">map</tspan></text>
-  <text x="240" y="178" font-family="'Bricolage Grotesque', 'Segoe UI', system-ui, sans-serif" font-size="19" fill="#b9a9aa" letter-spacing="1.5">Network traffic, sorted by an AI that never saw the answers.</text>
+  <text x="236" y="130" font-family="-apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-weight="700" font-size="92" letter-spacing="-3" fill="#f3ecea">flow<tspan fill="#d98a90">map</tspan></text>
+  <text x="240" y="178" font-family="-apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="19" fill="#b9a9aa" letter-spacing="1.5">Network traffic, sorted by an AI that never saw the answers.</text>
   <path d="M240 200 H956" stroke="#7a2d35" stroke-width="3" stroke-linecap="round"/>
 </svg>

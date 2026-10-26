@@ -369,11 +369,10 @@ def anomaly_eval(score: np.ndarray, dist: np.ndarray, y: np.ndarray, cat: np.nda
 
 
 def playground(flows: Flows, labels: np.ndarray, seed: int, per_cat: int = 4) -> list[dict]:
-    """A few attack flows per category for the red-team playground in the web UI."""
+    """A few flows per category (normal ones first) for the live demo in the web UI."""
     fr = flows.frame.assign(_cluster=labels)
-    att = fr[fr["label"] == 1]
     out = []
-    for c, g in att.groupby("attack_cat"):
+    for c, g in sorted(fr.groupby("attack_cat"), key=lambda kv: kv[0] != "Normal"):
         for _, row in g.sample(n=min(per_cat, len(g)), random_state=seed).iterrows():
             out.append({"category": str(c), "cluster": int(row["_cluster"]),
                         "flow": {f: _r(row[f], 6) for f in flows.features}})

@@ -1,0 +1,281 @@
+{
+ "total": 47,
+ "passed": 47,
+ "failed": 0,
+ "seconds": 43.4,
+ "date": "2026-10-26",
+ "python": "3.14.4",
+ "exit_code": 0,
+ "groups": [
+  {
+   "file": "test_cli",
+   "tests": [
+    {
+     "name": "features",
+     "ok": true,
+     "seconds": 0.08
+    },
+    {
+     "name": "analyze predict report",
+     "ok": true,
+     "seconds": 3.85
+    },
+    {
+     "name": "no ttl",
+     "ok": true,
+     "seconds": 1.28
+    },
+    {
+     "name": "redteam command",
+     "ok": true,
+     "seconds": 3.13
+    },
+    {
+     "name": "bad file is a clean error",
+     "ok": true,
+     "seconds": 0.02
+    },
+    {
+     "name": "figures",
+     "ok": true,
+     "seconds": 7.05
+    }
+   ]
+  },
+  {
+   "file": "test_data",
+   "tests": [
+    {
+     "name": "missing columns named",
+     "ok": true,
+     "seconds": 0.0
+    },
+    {
+     "name": "truth required when asked",
+     "ok": true,
+     "seconds": 0.0
+    },
+    {
+     "name": "broken rows dropped",
+     "ok": true,
+     "seconds": 0.01
+    },
+    {
+     "name": "sample is reproducible",
+     "ok": true,
+     "seconds": 0.05
+    },
+    {
+     "name": "truth normalised",
+     "ok": true,
+     "seconds": 0.01
+    },
+    {
+     "name": "no truth is fine",
+     "ok": true,
+     "seconds": 0.01
+    },
+    {
+     "name": "load reads csv",
+     "ok": true,
+     "seconds": 0.06
+    },
+    {
+     "name": "load missing file",
+     "ok": true,
+     "seconds": 0.01
+    }
+   ]
+  },
+  {
+   "file": "test_model",
+   "tests": [
+    {
+     "name": "save load roundtrip",
+     "ok": true,
+     "seconds": 2.35
+    },
+    {
+     "name": "assign matches kmeans",
+     "ok": true,
+     "seconds": 0.01
+    },
+    {
+     "name": "inverse transform",
+     "ok": true,
+     "seconds": 0.01
+    },
+    {
+     "name": "web export is plain",
+     "ok": true,
+     "seconds": 0.0
+    }
+   ]
+  },
+  {
+   "file": "test_pipeline",
+   "tests": [
+    {
+     "name": "report is json",
+     "ok": true,
+     "seconds": 0.01
+    },
+    {
+     "name": "labels never reach the algorithms",
+     "ok": true,
+     "seconds": 1.24
+    },
+    {
+     "name": "scaling is standard",
+     "ok": true,
+     "seconds": 0.0
+    },
+    {
+     "name": "sweep and selection",
+     "ok": true,
+     "seconds": 0.0
+    },
+    {
+     "name": "forced k",
+     "ok": true,
+     "seconds": 0.98
+    },
+    {
+     "name": "elbow finds the bend",
+     "ok": true,
+     "seconds": 0.0
+    },
+    {
+     "name": "reveal consistent",
+     "ok": true,
+     "seconds": 0.0
+    },
+    {
+     "name": "prevalence math",
+     "ok": true,
+     "seconds": 0.0
+    },
+    {
+     "name": "ttl check",
+     "ok": true,
+     "seconds": 0.0
+    },
+    {
+     "name": "anomaly scores",
+     "ok": true,
+     "seconds": 0.0
+    },
+    {
+     "name": "takeaways",
+     "ok": true,
+     "seconds": 0.0
+    },
+    {
+     "name": "without truth",
+     "ok": true,
+     "seconds": 0.87
+    },
+    {
+     "name": "evaluate on other split",
+     "ok": true,
+     "seconds": 0.06
+    },
+    {
+     "name": "assign table",
+     "ok": true,
+     "seconds": 0.06
+    }
+   ]
+  },
+  {
+   "file": "test_redteam",
+   "tests": [
+    {
+     "name": "disguise lands in a normal cluster",
+     "ok": true,
+     "seconds": 0.09
+    },
+    {
+     "name": "disguise is minimal",
+     "ok": true,
+     "seconds": 0.23
+    },
+    {
+     "name": "realistic rules",
+     "ok": true,
+     "seconds": 0.06
+    },
+    {
+     "name": "derive matches dataset formula",
+     "ok": true,
+     "seconds": 0.0
+    },
+    {
+     "name": "already hidden needs nothing",
+     "ok": true,
+     "seconds": 0.0
+    },
+    {
+     "name": "campaign summary",
+     "ok": true,
+     "seconds": 0.08
+    }
+   ]
+  },
+  {
+   "file": "test_web",
+   "tests": [
+    {
+     "name": "page and assets",
+     "ok": true,
+     "seconds": 0.61
+    },
+    {
+     "name": "status lists data files",
+     "ok": true,
+     "seconds": 0.53
+    },
+    {
+     "name": "analyze file then predict and download",
+     "ok": true,
+     "seconds": 1.51
+    },
+    {
+     "name": "upload",
+     "ok": true,
+     "seconds": 1.41
+    },
+    {
+     "name": "only listed files can be read",
+     "ok": true,
+     "seconds": 0.55
+    },
+    {
+     "name": "cross origin post refused",
+     "ok": true,
+     "seconds": 0.53
+    },
+    {
+     "name": "bad k range",
+     "ok": true,
+     "seconds": 0.52
+    },
+    {
+     "name": "html report is self contained",
+     "ok": true,
+     "seconds": 0.01
+    }
+   ]
+  },
+  {
+   "file": "test_web_parity",
+   "tests": [
+    {
+     "name": "engine parity",
+     "ok": true,
+     "seconds": 0.39
+    }
+   ]
+  }
+ ]
+}

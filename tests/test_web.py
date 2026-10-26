@@ -58,10 +58,8 @@ def test_page_and_assets(server):
     assert b'src="app.js"' in body and b"<!--SCRIPTS-->" not in body
     assert get(server + "/app.js")[0] == 200
     assert get(server + "/engine.js")[0] == 200
-    code, ctype, body = get(server + "/fonts/instrument-serif.woff2")
-    assert code == 200 and ctype == "font/woff2" and body[:4] == b"wOF2"
     with pytest.raises(urllib.error.HTTPError):
-        get(server + "/fonts/../web.py")
+        get(server + "/../web.py")
 
 
 def test_status_lists_data_files(server):
