@@ -19,6 +19,6 @@
   </g>
 
   <text x="236" y="132" font-family="'Instrument Serif', 'Iowan Old Style', 'Palatino Linotype', Georgia, serif" font-style="italic" font-size="108" fill="#f3ecea">flow<tspan fill="#d98a90">map</tspan></text>
-  <text x="240" y="178" font-family="'Bricolage Grotesque', 'Segoe UI', system-ui, sans-serif" font-size="19" fill="#b9a9aa" letter-spacing="1.5">An AI sorts network traffic without the answers. Then we check what it got right.</text>
+  <text x="240" y="178" font-family="'Bricolage Grotesque', 'Segoe UI', system-ui, sans-serif" font-size="19" fill="#b9a9aa" letter-spacing="1.5">Network traffic, sorted by an AI that never saw the answers.</text>
   <path d="M240 200 H956" stroke="#7a2d35" stroke-width="3" stroke-linecap="round"/>
 </svg>
