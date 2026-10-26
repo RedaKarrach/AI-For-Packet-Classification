@@ -1,0 +1,26 @@
+# the dataset (download it, see data/README.md)
+data/*.csv
+data/*.parquet
+data/*.zip
+
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.venv/
+.pytest_cache/
+.ruff_cache/
+
+# run outputs
+/out/
+/figures/
+*.flowmap.json
+*.flowmap.html
+*.joblib
+
+.claude/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
