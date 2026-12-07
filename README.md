@@ -1,4 +1,4 @@
-<p align="center"><img src="docs/assets/logo-wordmark.svg" width="860" alt="flowmap"></p>
+<p align="center"><img src="docs/assets/logo-wordmark.png" width="860" alt="flowmap: unsupervised clustering of network connections"></p>
 
 # flowmap
 
